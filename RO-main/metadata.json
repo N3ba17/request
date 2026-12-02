@@ -1,0 +1,6 @@
+{
+  "name": "FlowProcure - Material, Service & Machine Workflow Hub",
+  "description": "Enterprise material, service, and machine flow management system featuring real-time stage tracking, multi-tier approvals, automated out-of-stock reorders, dynamic items customization, audit logs, and bottleneck diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
